@@ -6,6 +6,9 @@
 
 # Technology
 
+* Terraform
+* Github + Github Actions
+
 ## Tutorials
 
 * https://medium.com/@jakub.jantosik/aws-lambda-and-rust-building-aws-lambda-functions-with-terraform-pt-1-a09e5c0a0cb9
@@ -25,6 +28,8 @@
 
 ## UI
 
+* React
+* React Native
 * https://docs.amplify.aws/
 * https://docs.amplify.aws/ui/
 * https://ui.docs.amplify.aws/
@@ -36,21 +41,20 @@
 * https://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://docs.gitlab.com/ee/topics/gitlab_flow.html
 
-# To Categorize
+## AWS
 
-```
+GDPR?
 
-Terraform
-React
-React Native
-DynamoDB
-Github + Github Actions (Aparte Org)
-https://aws.amazon.com/dynamodb/?c=db&sec=srv
-DynamoDB, S3, CloudFront, API Gateway (HTTP API)
-Cognito
-SNS SQS
+* DynamoDB
+* S3
+* CloudFront
+* API Gateway (HTTP API)
+* Cognito
+* SNS
+* SQS
+* ...
 
-https://epsagon.com/development/the-hitchhikers-guide-to-serverless/
-https://epsagon.com/development/considerations-for-the-beginner-serverless-developer/
-AWS - GDPR
-```
+## Serverless
+
+* https://epsagon.com/development/the-hitchhikers-guide-to-serverless/
+* https://epsagon.com/development/considerations-for-the-beginner-serverless-developer/
