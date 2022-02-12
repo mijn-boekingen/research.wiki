@@ -22,7 +22,8 @@
 
 * [AWS Lambda and Rust: Building AWS Lambda functions with Terraform](https://medium.com/@jakub.jantosik/aws-lambda-and-rust-building-aws-lambda-functions-with-terraform-pt-1-a09e5c0a0cb9)
 * [Hello World Lambda - softprops/serverless-aws-rust-http/blob/master/src/main.rs](https://github.com/softprops/serverless-aws-rust-http/blob/master/src/main.rs)
-* [Echo Service Lambda](https://github.com/softprops/serverless-aws-rust/blob/master/src/main.rs)
+* [Echo Service Lambda - softprops/serverless-aws-rust/blob/master/src/main.rs](https://github.com/softprops/serverless-aws-rust/blob/master/src/main.rs)
+* [atlex00/rust-lambda-terraform-hello-world](https://github.com/atlex00/rust-lambda-terraform-hello-world)
 
 ### Resources
 
