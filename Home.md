@@ -6,6 +6,6 @@
 
 ## Rust
 
-* https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/
-* https://www.rust-lang.org/learn
-* https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/
+* [Microsoft - First Steps - https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
+* [Learn Rust - https://www.rust-lang.org/learn](https://www.rust-lang.org/learn)
+* [Rust in Jetbrains - https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
