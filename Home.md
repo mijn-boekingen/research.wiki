@@ -31,6 +31,7 @@
 * [Learn Rust - www.rust-lang.org/learn](https://www.rust-lang.org/learn)
 * [Rust in Jetbrains - blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
 * [awslabs/aws-lambda-rust-runtime](https://github.com/awslabs/aws-lambda-rust-runtime)
+* [aws-samples/serverless-rust-demo](https://github.com/aws-samples/serverless-rust-demo)
 * [ddprrt/serverless-rust](https://github.com/ddprrt/serverless-rust)
 * [rust-serverless/lambda-rust](https://github.com/rust-serverless/lambda-rust/network)
 * [lambda_runtime crate - crates.io/crates/lambda_runtime](https://crates.io/crates/lambda_runtime)
