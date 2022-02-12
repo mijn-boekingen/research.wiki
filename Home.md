@@ -6,7 +6,7 @@
 
 # Technology
 
-* Terraform
+* [Terraform - www.terraform.io](https://www.terraform.io/)
 * Github + Github Actions
 
 ## Rust
@@ -20,9 +20,9 @@
 
 ### Resources
 
-* [Microsoft - First Steps - docs.microsoft.com/en-us/learn/paths/rust-first-steps/](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
+* [Microsoft - First Steps - docs.microsoft.com/en-us/learn/paths/rust-first-steps](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
 * [Learn Rust - www.rust-lang.org/learn](https://www.rust-lang.org/learn)
-* [Rust in Jetbrains - blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
+* [Rust in Jetbrains - blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
 * [awslabs/aws-lambda-rust-runtime](https://github.com/awslabs/aws-lambda-rust-runtime)
 * [ddprrt/serverless-rust](https://github.com/ddprrt/serverless-rust)
 
@@ -36,7 +36,7 @@
 
 ## Code Flow/Organisation
 
-* ADR
+* [ADR - Architecture Decision Record - joelparkerhenderson/architecture-decision-record](https://github.com/joelparkerhenderson/architecture-decision-record)
 * https://commitizen-tools.github.io/commitizen/
 * https://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://docs.gitlab.com/ee/topics/gitlab_flow.html
