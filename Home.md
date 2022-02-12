@@ -7,7 +7,11 @@
 # Technology
 
 * [Terraform - www.terraform.io](https://www.terraform.io/)
-* Github + Github Actions
+* [Github + Github Actions - github.com/features/actions](https://github.com/features/actions)
+
+## Basics
+
+* [GitHub Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github)
 
 ## Rust
 
