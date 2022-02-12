@@ -17,6 +17,7 @@
 ### Tutorials
 
 * [AWS Lambda and Rust: Building AWS Lambda functions with Terraform](https://medium.com/@jakub.jantosik/aws-lambda-and-rust-building-aws-lambda-functions-with-terraform-pt-1-a09e5c0a0cb9)
+* [Echo Service - softprops/serverless-aws-rust-http/blob/master/src/main.rs](https://github.com/softprops/serverless-aws-rust-http/blob/master/src/main.rs)
 
 ### Resources
 
