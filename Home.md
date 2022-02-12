@@ -1,38 +1,38 @@
 # Management
 
-* [Rework - https://basecamp.com/books/rework](https://basecamp.com/books/rework)
-* [How to communicate - https://basecamp.com/guides/how-we-communicate](https://basecamp.com/guides/how-we-communicate)
-* [Remote - https://basecamp.com/remote-resources](https://basecamp.com/remote-resources)
+* [Rework - basecamp.com/books/rework](https://basecamp.com/books/rework)
+* [How to communicate - basecamp.com/guides/how-we-communicate](https://basecamp.com/guides/how-we-communicate)
+* [Remote - basecamp.com/remote-resources](https://basecamp.com/remote-resources)
 
 # Technology
 
 * Terraform
 * Github + Github Actions
 
-## Tutorials
-
-* https://medium.com/@jakub.jantosik/aws-lambda-and-rust-building-aws-lambda-functions-with-terraform-pt-1-a09e5c0a0cb9
-
 ## Rust
 
 * AWS Lambda
 * Rust compiled to ARM
 
+### Tutorials
+
+* [AWS Lambda and Rust: Building AWS Lambda functions with Terraform](https://medium.com/@jakub.jantosik/aws-lambda-and-rust-building-aws-lambda-functions-with-terraform-pt-1-a09e5c0a0cb9)
+
 ### Resources
 
-* [Microsoft - First Steps - https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
-* [Learn Rust - https://www.rust-lang.org/learn](https://www.rust-lang.org/learn)
-* [Rust in Jetbrains - https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
-* https://github.com/awslabs/aws-lambda-rust-runtime
-* https://github.com/ddprrt/serverless-rust
+* [Microsoft - First Steps - docs.microsoft.com/en-us/learn/paths/rust-first-steps/](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
+* [Learn Rust - www.rust-lang.org/learn](https://www.rust-lang.org/learn)
+* [Rust in Jetbrains - blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
+* [awslabs/aws-lambda-rust-runtime](https://github.com/awslabs/aws-lambda-rust-runtime)
+* [ddprrt/serverless-rust](https://github.com/ddprrt/serverless-rust)
 
 ## UI
 
-* React
-* React Native
-* https://docs.amplify.aws/
-* https://docs.amplify.aws/ui/
-* https://ui.docs.amplify.aws/
+* [React - reactjs.org/](https://reactjs.org/)
+* [React Native - reactnative.dev/](https://reactnative.dev/)
+* [Amplify Framework Documentation - docs.amplify.aws](https://docs.amplify.aws/)
+* [Amplify UI Components - docs.amplify.aws/ui/](https://docs.amplify.aws/ui/)
+* [Amplify UI - ui.docs.amplify.aws/](https://ui.docs.amplify.aws/)
 
 ## Code Flow/Organisation
 
