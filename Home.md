@@ -33,6 +33,7 @@
 * [awslabs/aws-lambda-rust-runtime](https://github.com/awslabs/aws-lambda-rust-runtime)
 * [ddprrt/serverless-rust](https://github.com/ddprrt/serverless-rust)
 * [rust-serverless/lambda-rust](https://github.com/rust-serverless/lambda-rust/network)
+* [lambda_runtime crate - crates.io/crates/lambda_runtime](https://crates.io/crates/lambda_runtime)
 
 ## UI
 
