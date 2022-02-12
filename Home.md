@@ -1,3 +1,9 @@
+# Management
+
+https://basecamp.com/books/rework
+https://basecamp.com/guides/how-we-communicate
+https://basecamp.com/remote-resources
+
 # Technology
 
 ## Tutorials
@@ -9,3 +15,30 @@
 * [Microsoft - First Steps - https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/](https://docs.microsoft.com/en-us/learn/paths/rust-first-steps/)
 * [Learn Rust - https://www.rust-lang.org/learn](https://www.rust-lang.org/learn)
 * [Rust in Jetbrains - https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
+
+# To Categorize
+
+```
+AWS Lambda
+Rust compiled to ARM
+Terraform
+React
+React Native
+DynamoDB
+Github + Github Actions (Aparte Org)
+https://aws.amazon.com/dynamodb/?c=db&sec=srv
+DynamoDB, S3, CloudFront, API Gateway (HTTP API)
+Cognito
+SNS SQS
+https://docs.amplify.aws/
+https://docs.amplify.aws/ui/
+https://ui.docs.amplify.aws/
+https://datasift.github.io/gitflow/IntroducingGitFlow.html
+https://docs.gitlab.com/ee/topics/gitlab_flow.html
+ADR
+https://epsagon.com/development/the-hitchhikers-guide-to-serverless/
+https://epsagon.com/development/considerations-for-the-beginner-serverless-developer/
+https://github.com/awslabs/aws-lambda-rust-runtime
+https://github.com/ddprrt/serverless-rust
+AWS - GDPR
+```
