@@ -1,8 +1,8 @@
 # Management
 
-https://basecamp.com/books/rework
-https://basecamp.com/guides/how-we-communicate
-https://basecamp.com/remote-resources
+* [Rework - https://basecamp.com/books/rework](https://basecamp.com/books/rework)
+* [How to communicate - https://basecamp.com/guides/how-we-communicate](https://basecamp.com/guides/how-we-communicate)
+* [Remote - https://basecamp.com/remote-resources](https://basecamp.com/remote-resources)
 
 # Technology
 
