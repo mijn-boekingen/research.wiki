@@ -16,6 +16,12 @@
 * [Learn Rust - https://www.rust-lang.org/learn](https://www.rust-lang.org/learn)
 * [Rust in Jetbrains - https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/](https://blog.jetbrains.com/rust/2021/10/19/debugging-rust-in-jetbrains-ides-state-of-affairs/)
 
+## Code Flow
+
+* https://commitizen-tools.github.io/commitizen/
+* https://datasift.github.io/gitflow/IntroducingGitFlow.html
+* https://docs.gitlab.com/ee/topics/gitlab_flow.html
+
 # To Categorize
 
 ```
@@ -33,8 +39,6 @@ SNS SQS
 https://docs.amplify.aws/
 https://docs.amplify.aws/ui/
 https://ui.docs.amplify.aws/
-https://datasift.github.io/gitflow/IntroducingGitFlow.html
-https://docs.gitlab.com/ee/topics/gitlab_flow.html
 ADR
 https://epsagon.com/development/the-hitchhikers-guide-to-serverless/
 https://epsagon.com/development/considerations-for-the-beginner-serverless-developer/
