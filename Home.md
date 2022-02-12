@@ -28,11 +28,11 @@
 
 ## UI
 
-* [React - reactjs.org/](https://reactjs.org/)
-* [React Native - reactnative.dev/](https://reactnative.dev/)
+* [React - reactjs.org](https://reactjs.org/)
+* [React Native - reactnative.dev](https://reactnative.dev/)
 * [Amplify Framework Documentation - docs.amplify.aws](https://docs.amplify.aws/)
-* [Amplify UI Components - docs.amplify.aws/ui/](https://docs.amplify.aws/ui/)
-* [Amplify UI - ui.docs.amplify.aws/](https://ui.docs.amplify.aws/)
+* [Amplify UI Components - docs.amplify.aws/ui](https://docs.amplify.aws/ui/)
+* [Amplify UI - ui.docs.amplify.aws](https://ui.docs.amplify.aws/)
 
 ## Code Flow/Organisation
 
