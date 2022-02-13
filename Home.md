@@ -35,6 +35,7 @@
 * [aws-samples/serverless-rust-demo](https://github.com/aws-samples/serverless-rust-demo)
 * [ddprrt/serverless-rust](https://github.com/ddprrt/serverless-rust)
 * [rust-serverless/lambda-rust](https://github.com/rust-serverless/lambda-rust/network)
+* [vvilhonen/cargo-aws-lambda](https://github.com/vvilhonen/cargo-aws-lambda)
 * [lambda_runtime crate - crates.io/crates/lambda_runtime](https://crates.io/crates/lambda_runtime)
 
 ## UI
