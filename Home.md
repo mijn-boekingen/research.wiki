@@ -24,6 +24,7 @@
 * [Hello World Lambda - softprops/serverless-aws-rust-http/blob/master/src/main.rs](https://github.com/softprops/serverless-aws-rust-http/blob/master/src/main.rs)
 * [Echo Service Lambda - softprops/serverless-aws-rust/blob/master/src/main.rs](https://github.com/softprops/serverless-aws-rust/blob/master/src/main.rs)
 * [atlex00/rust-lambda-terraform-hello-world](https://github.com/atlex00/rust-lambda-terraform-hello-world)
+* [You can now build your serverless workloads in a Docker container with FaaS. - dashbird.io/blog/deploying-aws-lambda-with-docker](https://dashbird.io/blog/deploying-aws-lambda-with-docker/)
 
 ### Resources
 
