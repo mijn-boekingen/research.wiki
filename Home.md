@@ -47,7 +47,7 @@
 ## Code Flow/Organisation
 
 * [ADR - Architecture Decision Record - joelparkerhenderson/architecture-decision-record](https://github.com/joelparkerhenderson/architecture-decision-record)
-* https://commitizen-tools.github.io/commitizen/
+* https://github.com/commitizen/cz-cli
 * https://datasift.github.io/gitflow/IntroducingGitFlow.html
 * https://docs.gitlab.com/ee/topics/gitlab_flow.html
 
